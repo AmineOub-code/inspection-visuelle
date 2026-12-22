@@ -1,0 +1,172 @@
+{
+ "objet": "cashew",
+ "nom": "Noix de cajou",
+ "images": {
+  "apprentissage": 300,
+  "reglage": 90,
+  "test": 150
+ },
+ "simple": {
+  "auroc_image": 0.9398,
+  "auroc_pixel": 0.8543918574036322,
+  "seuil": 0.5194433331489563,
+  "defauts": 100,
+  "defauts_manques": 26,
+  "bonnes": 50,
+  "bonnes_rejetees": 1,
+  "defauts_detectes": 74,
+  "defauts_detectes_localises": 69,
+  "banque": 3000,
+  "ms_par_image": 128.3744924666659,
+  "atelier": {
+   "lumière -20 %": {
+    "auroc_image": 0.9574,
+    "defauts": 100,
+    "defauts_manques": 26,
+    "bonnes": 50,
+    "bonnes_rejetees": 1
+   },
+   "lumière +20 %": {
+    "auroc_image": 0.9628,
+    "defauts": 100,
+    "defauts_manques": 6,
+    "bonnes": 50,
+    "bonnes_rejetees": 10
+   },
+   "pièce tournée de 3°": {
+    "auroc_image": 0.9424,
+    "defauts": 100,
+    "defauts_manques": 24,
+    "bonnes": 50,
+    "bonnes_rejetees": 3,
+    "temoin": {
+     "defauts": 100,
+     "defauts_manques": 26,
+     "bonnes": 50,
+     "bonnes_rejetees": 0
+    }
+   },
+   "pièce tournée de 8°": {
+    "auroc_image": 0.9344,
+    "defauts": 100,
+    "defauts_manques": 26,
+    "bonnes": 50,
+    "bonnes_rejetees": 1,
+    "temoin": {
+     "defauts": 100,
+     "defauts_manques": 26,
+     "bonnes": 50,
+     "bonnes_rejetees": 0
+    }
+   },
+   "image un peu floue": {
+    "auroc_image": 0.8628,
+    "defauts": 100,
+    "defauts_manques": 0,
+    "bonnes": 50,
+    "bonnes_rejetees": 50
+   }
+  }
+ },
+ "atelier": {
+  "auroc_image": 0.9382,
+  "auroc_pixel": 0.8625411557124382,
+  "seuil": 0.5329077243804932,
+  "defauts": 100,
+  "defauts_manques": 31,
+  "bonnes": 50,
+  "bonnes_rejetees": 1,
+  "defauts_detectes": 69,
+  "defauts_detectes_localises": 65,
+  "banque": 3000,
+  "ms_par_image": 127.19347879999913,
+  "atelier": {
+   "lumière -20 %": {
+    "auroc_image": 0.9386,
+    "defauts": 100,
+    "defauts_manques": 30,
+    "bonnes": 50,
+    "bonnes_rejetees": 1
+   },
+   "lumière +20 %": {
+    "auroc_image": 0.966,
+    "defauts": 100,
+    "defauts_manques": 18,
+    "bonnes": 50,
+    "bonnes_rejetees": 3
+   },
+   "pièce tournée de 3°": {
+    "auroc_image": 0.953,
+    "defauts": 100,
+    "defauts_manques": 32,
+    "bonnes": 50,
+    "bonnes_rejetees": 3,
+    "temoin": {
+     "defauts": 100,
+     "defauts_manques": 32,
+     "bonnes": 50,
+     "bonnes_rejetees": 1
+    }
+   },
+   "pièce tournée de 8°": {
+    "auroc_image": 0.9376,
+    "defauts": 100,
+    "defauts_manques": 33,
+    "bonnes": 50,
+    "bonnes_rejetees": 0,
+    "temoin": {
+     "defauts": 100,
+     "defauts_manques": 32,
+     "bonnes": 50,
+     "bonnes_rejetees": 1
+    }
+   },
+   "image un peu floue": {
+    "auroc_image": 0.8566,
+    "defauts": 100,
+    "defauts_manques": 11,
+    "bonnes": 50,
+    "bonnes_rejetees": 29
+   }
+  }
+ },
+ "petit_256": {
+  "auroc_image": 0.9506,
+  "auroc_pixel": 0.9554115321608935,
+  "seuil": 0.45181307196617126,
+  "defauts": 100,
+  "defauts_manques": 37,
+  "bonnes": 50,
+  "bonnes_rejetees": 1,
+  "defauts_detectes": 63,
+  "defauts_detectes_localises": 56,
+  "banque": 3000,
+  "ms_par_image": 36.10104966666464
+ },
+ "lourd_256": {
+  "auroc_image": 0.9334,
+  "auroc_pixel": 0.9758750755768129,
+  "seuil": 0.44413575530052185,
+  "defauts": 100,
+  "defauts_manques": 43,
+  "bonnes": 50,
+  "bonnes_rejetees": 1,
+  "defauts_detectes": 57,
+  "defauts_detectes_localises": 46,
+  "banque": 3000,
+  "ms_par_image": 154.6572868666696
+ },
+ "lourd_512": {
+  "auroc_image": 0.9006,
+  "auroc_pixel": 0.9176642850850817,
+  "seuil": 0.5286108255386353,
+  "defauts": 100,
+  "defauts_manques": 31,
+  "bonnes": 50,
+  "bonnes_rejetees": 4,
+  "defauts_detectes": 69,
+  "defauts_detectes_localises": 59,
+  "banque": 3000,
+  "ms_par_image": 715.0516377333284
+ }
+}

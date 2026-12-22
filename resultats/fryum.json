@@ -1,0 +1,172 @@
+{
+ "objet": "fryum",
+ "nom": "Snack rond",
+ "images": {
+  "apprentissage": 300,
+  "reglage": 90,
+  "test": 150
+ },
+ "simple": {
+  "auroc_image": 0.9752,
+  "auroc_pixel": 0.92471336732647,
+  "seuil": 0.4949359893798828,
+  "defauts": 100,
+  "defauts_manques": 15,
+  "bonnes": 50,
+  "bonnes_rejetees": 3,
+  "defauts_detectes": 85,
+  "defauts_detectes_localises": 74,
+  "banque": 3000,
+  "ms_par_image": 205.00794066666685,
+  "atelier": {
+   "lumière -20 %": {
+    "auroc_image": 0.971,
+    "defauts": 100,
+    "defauts_manques": 8,
+    "bonnes": 50,
+    "bonnes_rejetees": 5
+   },
+   "lumière +20 %": {
+    "auroc_image": 0.9538,
+    "defauts": 100,
+    "defauts_manques": 1,
+    "bonnes": 50,
+    "bonnes_rejetees": 33
+   },
+   "pièce tournée de 3°": {
+    "auroc_image": 0.9688,
+    "defauts": 100,
+    "defauts_manques": 13,
+    "bonnes": 50,
+    "bonnes_rejetees": 4,
+    "temoin": {
+     "defauts": 100,
+     "defauts_manques": 15,
+     "bonnes": 50,
+     "bonnes_rejetees": 2
+    }
+   },
+   "pièce tournée de 8°": {
+    "auroc_image": 0.9666,
+    "defauts": 100,
+    "defauts_manques": 13,
+    "bonnes": 50,
+    "bonnes_rejetees": 2,
+    "temoin": {
+     "defauts": 100,
+     "defauts_manques": 15,
+     "bonnes": 50,
+     "bonnes_rejetees": 2
+    }
+   },
+   "image un peu floue": {
+    "auroc_image": 0.9204,
+    "defauts": 100,
+    "defauts_manques": 0,
+    "bonnes": 50,
+    "bonnes_rejetees": 50
+   }
+  }
+ },
+ "atelier": {
+  "auroc_image": 0.979,
+  "auroc_pixel": 0.9220693771921848,
+  "seuil": 0.49893516302108765,
+  "defauts": 100,
+  "defauts_manques": 12,
+  "bonnes": 50,
+  "bonnes_rejetees": 3,
+  "defauts_detectes": 88,
+  "defauts_detectes_localises": 76,
+  "banque": 3000,
+  "ms_par_image": 201.4246297999989,
+  "atelier": {
+   "lumière -20 %": {
+    "auroc_image": 0.9736,
+    "defauts": 100,
+    "defauts_manques": 6,
+    "bonnes": 50,
+    "bonnes_rejetees": 5
+   },
+   "lumière +20 %": {
+    "auroc_image": 0.9586,
+    "defauts": 100,
+    "defauts_manques": 4,
+    "bonnes": 50,
+    "bonnes_rejetees": 22
+   },
+   "pièce tournée de 3°": {
+    "auroc_image": 0.9882,
+    "defauts": 100,
+    "defauts_manques": 11,
+    "bonnes": 50,
+    "bonnes_rejetees": 1,
+    "temoin": {
+     "defauts": 100,
+     "defauts_manques": 12,
+     "bonnes": 50,
+     "bonnes_rejetees": 2
+    }
+   },
+   "pièce tournée de 8°": {
+    "auroc_image": 0.9758,
+    "defauts": 100,
+    "defauts_manques": 13,
+    "bonnes": 50,
+    "bonnes_rejetees": 0,
+    "temoin": {
+     "defauts": 100,
+     "defauts_manques": 12,
+     "bonnes": 50,
+     "bonnes_rejetees": 2
+    }
+   },
+   "image un peu floue": {
+    "auroc_image": 0.9322,
+    "defauts": 100,
+    "defauts_manques": 1,
+    "bonnes": 50,
+    "bonnes_rejetees": 34
+   }
+  }
+ },
+ "petit_256": {
+  "auroc_image": 0.9374,
+  "auroc_pixel": 0.9198727846260312,
+  "seuil": 0.417989581823349,
+  "defauts": 100,
+  "defauts_manques": 41,
+  "bonnes": 50,
+  "bonnes_rejetees": 2,
+  "defauts_detectes": 59,
+  "defauts_detectes_localises": 47,
+  "banque": 3000,
+  "ms_par_image": 67.70343466666873
+ },
+ "lourd_256": {
+  "auroc_image": 0.942,
+  "auroc_pixel": 0.9080694920260769,
+  "seuil": 0.4100584387779236,
+  "defauts": 100,
+  "defauts_manques": 36,
+  "bonnes": 50,
+  "bonnes_rejetees": 2,
+  "defauts_detectes": 64,
+  "defauts_detectes_localises": 46,
+  "banque": 3000,
+  "ms_par_image": 275.97926819999736
+ },
+ "lourd_512": {
+  "auroc_image": 0.9684,
+  "auroc_pixel": 0.9098884314308451,
+  "seuil": 0.49046313762664795,
+  "defauts": 100,
+  "defauts_manques": 26,
+  "bonnes": 50,
+  "bonnes_rejetees": 2,
+  "defauts_detectes": 74,
+  "defauts_detectes_localises": 66,
+  "banque": 3000,
+  "ms_par_image": 992.2536013333229
+ }
+}

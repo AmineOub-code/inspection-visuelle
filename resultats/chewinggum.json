@@ -1,0 +1,172 @@
+{
+ "objet": "chewinggum",
+ "nom": "Chewing-gum",
+ "images": {
+  "apprentissage": 300,
+  "reglage": 91,
+  "test": 150
+ },
+ "simple": {
+  "auroc_image": 0.9724,
+  "auroc_pixel": 0.982355352396364,
+  "seuil": 0.5789490342140198,
+  "defauts": 100,
+  "defauts_manques": 8,
+  "bonnes": 50,
+  "bonnes_rejetees": 1,
+  "defauts_detectes": 92,
+  "defauts_detectes_localises": 91,
+  "banque": 3000,
+  "ms_par_image": 336.35098846666926,
+  "atelier": {
+   "lumière -20 %": {
+    "auroc_image": 0.9784,
+    "defauts": 100,
+    "defauts_manques": 7,
+    "bonnes": 50,
+    "bonnes_rejetees": 1
+   },
+   "lumière +20 %": {
+    "auroc_image": 0.9512,
+    "defauts": 100,
+    "defauts_manques": 3,
+    "bonnes": 50,
+    "bonnes_rejetees": 30
+   },
+   "pièce tournée de 3°": {
+    "auroc_image": 0.9722,
+    "defauts": 100,
+    "defauts_manques": 6,
+    "bonnes": 50,
+    "bonnes_rejetees": 1,
+    "temoin": {
+     "defauts": 100,
+     "defauts_manques": 8,
+     "bonnes": 50,
+     "bonnes_rejetees": 1
+    }
+   },
+   "pièce tournée de 8°": {
+    "auroc_image": 0.9742,
+    "defauts": 100,
+    "defauts_manques": 6,
+    "bonnes": 50,
+    "bonnes_rejetees": 1,
+    "temoin": {
+     "defauts": 100,
+     "defauts_manques": 8,
+     "bonnes": 50,
+     "bonnes_rejetees": 1
+    }
+   },
+   "image un peu floue": {
+    "auroc_image": 0.967,
+    "defauts": 100,
+    "defauts_manques": 3,
+    "bonnes": 50,
+    "bonnes_rejetees": 24
+   }
+  }
+ },
+ "atelier": {
+  "auroc_image": 0.9685,
+  "auroc_pixel": 0.9822904800825478,
+  "seuil": 0.5739483833312988,
+  "defauts": 100,
+  "defauts_manques": 5,
+  "bonnes": 50,
+  "bonnes_rejetees": 2,
+  "defauts_detectes": 95,
+  "defauts_detectes_localises": 93,
+  "banque": 3000,
+  "ms_par_image": 343.7763660666709,
+  "atelier": {
+   "lumière -20 %": {
+    "auroc_image": 0.97,
+    "defauts": 100,
+    "defauts_manques": 6,
+    "bonnes": 50,
+    "bonnes_rejetees": 5
+   },
+   "lumière +20 %": {
+    "auroc_image": 0.9598,
+    "defauts": 100,
+    "defauts_manques": 8,
+    "bonnes": 50,
+    "bonnes_rejetees": 2
+   },
+   "pièce tournée de 3°": {
+    "auroc_image": 0.961,
+    "defauts": 100,
+    "defauts_manques": 6,
+    "bonnes": 50,
+    "bonnes_rejetees": 1,
+    "temoin": {
+     "defauts": 100,
+     "defauts_manques": 6,
+     "bonnes": 50,
+     "bonnes_rejetees": 1
+    }
+   },
+   "pièce tournée de 8°": {
+    "auroc_image": 0.976,
+    "defauts": 100,
+    "defauts_manques": 6,
+    "bonnes": 50,
+    "bonnes_rejetees": 2,
+    "temoin": {
+     "defauts": 100,
+     "defauts_manques": 6,
+     "bonnes": 50,
+     "bonnes_rejetees": 1
+    }
+   },
+   "image un peu floue": {
+    "auroc_image": 0.9668,
+    "defauts": 100,
+    "defauts_manques": 5,
+    "bonnes": 50,
+    "bonnes_rejetees": 15
+   }
+  }
+ },
+ "petit_256": {
+  "auroc_image": 0.9738,
+  "auroc_pixel": 0.9734802967554983,
+  "seuil": 0.4704180061817169,
+  "defauts": 100,
+  "defauts_manques": 7,
+  "bonnes": 50,
+  "bonnes_rejetees": 3,
+  "defauts_detectes": 93,
+  "defauts_detectes_localises": 87,
+  "banque": 3000,
+  "ms_par_image": 120.36066099999516
+ },
+ "lourd_256": {
+  "auroc_image": 0.9622,
+  "auroc_pixel": 0.9721675083317125,
+  "seuil": 0.4957652688026428,
+  "defauts": 100,
+  "defauts_manques": 10,
+  "bonnes": 50,
+  "bonnes_rejetees": 3,
+  "defauts_detectes": 90,
+  "defauts_detectes_localises": 79,
+  "banque": 3000,
+  "ms_par_image": 466.9070083333281
+ },
+ "lourd_512": {
+  "auroc_image": 0.9718,
+  "auroc_pixel": 0.9780873461267299,
+  "seuil": 0.5859045386314392,
+  "defauts": 100,
+  "defauts_manques": 10,
+  "bonnes": 50,
+  "bonnes_rejetees": 2,
+  "defauts_detectes": 90,
+  "defauts_detectes_localises": 87,
+  "banque": 3000,
+  "ms_par_image": 1648.7406545999875
+ }
+}

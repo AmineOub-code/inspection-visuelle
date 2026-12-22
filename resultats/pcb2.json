@@ -1,0 +1,172 @@
+{
+ "objet": "pcb2",
+ "nom": "Carte électronique 2",
+ "images": {
+  "apprentissage": 300,
+  "reglage": 181,
+  "test": 200
+ },
+ "simple": {
+  "auroc_image": 0.9328,
+  "auroc_pixel": 0.9724438048215422,
+  "seuil": 0.5727043747901917,
+  "defauts": 100,
+  "defauts_manques": 27,
+  "bonnes": 100,
+  "bonnes_rejetees": 4,
+  "defauts_detectes": 73,
+  "defauts_detectes_localises": 66,
+  "banque": 3000,
+  "ms_par_image": 388.2117206666635,
+  "atelier": {
+   "lumière -20 %": {
+    "auroc_image": 0.9517,
+    "defauts": 100,
+    "defauts_manques": 21,
+    "bonnes": 100,
+    "bonnes_rejetees": 5
+   },
+   "lumière +20 %": {
+    "auroc_image": 0.9496,
+    "defauts": 100,
+    "defauts_manques": 19,
+    "bonnes": 100,
+    "bonnes_rejetees": 5
+   },
+   "pièce tournée de 3°": {
+    "auroc_image": 0.9409,
+    "defauts": 100,
+    "defauts_manques": 21,
+    "bonnes": 100,
+    "bonnes_rejetees": 3,
+    "temoin": {
+     "defauts": 100,
+     "defauts_manques": 27,
+     "bonnes": 100,
+     "bonnes_rejetees": 3
+    }
+   },
+   "pièce tournée de 8°": {
+    "auroc_image": 0.9037,
+    "defauts": 100,
+    "defauts_manques": 4,
+    "bonnes": 100,
+    "bonnes_rejetees": 65,
+    "temoin": {
+     "defauts": 100,
+     "defauts_manques": 27,
+     "bonnes": 100,
+     "bonnes_rejetees": 3
+    }
+   },
+   "image un peu floue": {
+    "auroc_image": 0.9037,
+    "defauts": 100,
+    "defauts_manques": 7,
+    "bonnes": 100,
+    "bonnes_rejetees": 43
+   }
+  }
+ },
+ "atelier": {
+  "auroc_image": 0.917,
+  "auroc_pixel": 0.9742254915843979,
+  "seuil": 0.5646751523017883,
+  "defauts": 100,
+  "defauts_manques": 21,
+  "bonnes": 100,
+  "bonnes_rejetees": 4,
+  "defauts_detectes": 79,
+  "defauts_detectes_localises": 71,
+  "banque": 3000,
+  "ms_par_image": 331.6930785333322,
+  "atelier": {
+   "lumière -20 %": {
+    "auroc_image": 0.9298,
+    "defauts": 100,
+    "defauts_manques": 17,
+    "bonnes": 100,
+    "bonnes_rejetees": 4
+   },
+   "lumière +20 %": {
+    "auroc_image": 0.9364,
+    "defauts": 100,
+    "defauts_manques": 17,
+    "bonnes": 100,
+    "bonnes_rejetees": 5
+   },
+   "pièce tournée de 3°": {
+    "auroc_image": 0.9326,
+    "defauts": 100,
+    "defauts_manques": 21,
+    "bonnes": 100,
+    "bonnes_rejetees": 3,
+    "temoin": {
+     "defauts": 100,
+     "defauts_manques": 21,
+     "bonnes": 100,
+     "bonnes_rejetees": 4
+    }
+   },
+   "pièce tournée de 8°": {
+    "auroc_image": 0.896,
+    "defauts": 100,
+    "defauts_manques": 4,
+    "bonnes": 100,
+    "bonnes_rejetees": 69,
+    "temoin": {
+     "defauts": 100,
+     "defauts_manques": 21,
+     "bonnes": 100,
+     "bonnes_rejetees": 4
+    }
+   },
+   "image un peu floue": {
+    "auroc_image": 0.9033,
+    "defauts": 100,
+    "defauts_manques": 17,
+    "bonnes": 100,
+    "bonnes_rejetees": 13
+   }
+  }
+ },
+ "petit_256": {
+  "auroc_image": 0.8149,
+  "auroc_pixel": 0.9615947047992833,
+  "seuil": 0.477168470621109,
+  "defauts": 100,
+  "defauts_manques": 48,
+  "bonnes": 100,
+  "bonnes_rejetees": 7,
+  "defauts_detectes": 52,
+  "defauts_detectes_localises": 38,
+  "banque": 3000,
+  "ms_par_image": 117.37215279999873
+ },
+ "lourd_256": {
+  "auroc_image": 0.7582,
+  "auroc_pixel": 0.9363732296495838,
+  "seuil": 0.4855758845806122,
+  "defauts": 100,
+  "defauts_manques": 71,
+  "bonnes": 100,
+  "bonnes_rejetees": 4,
+  "defauts_detectes": 29,
+  "defauts_detectes_localises": 19,
+  "banque": 3000,
+  "ms_par_image": 430.9409801333307
+ },
+ "lourd_512": {
+  "auroc_image": 0.8899,
+  "auroc_pixel": 0.971498719762542,
+  "seuil": 0.5498470664024353,
+  "defauts": 100,
+  "defauts_manques": 42,
+  "bonnes": 100,
+  "bonnes_rejetees": 4,
+  "defauts_detectes": 58,
+  "defauts_detectes_localises": 52,
+  "banque": 3000,
+  "ms_par_image": 1664.1030271333268
+ }
+}

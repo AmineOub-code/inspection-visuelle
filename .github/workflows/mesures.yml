@@ -1,0 +1,58 @@
+name: Mesures
+# Refait toutes les mesures depuis les données d'origine : téléchargement, apprentissage, test, démo.
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  modele:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu && pip install onnx onnxruntime numpy
+      - run: python modele/exporter.py resnet18 modele/resnet18.onnx --compact && python modele/exporter.py wide_resnet50_2 modele/wide_resnet50_2.onnx
+      - uses: actions/upload-artifact@v4
+        with: {name: modeles, path: modele/*.onnx, retention-days: 3}
+  objet:
+    needs: modele
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        objet: [candle, capsules, cashew, chewinggum, fryum, macaroni1, macaroni2, pcb1, pcb2, pcb3, pcb4, pipe_fryum]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -e .
+      - uses: actions/download-artifact@v4
+        with: {name: modeles, path: modele}
+      - run: python -m inspection.evaluer ${{ matrix.objet }} --grand-modele modele/wide_resnet50_2.onnx
+      - uses: actions/upload-artifact@v4
+        with:
+          name: objet-${{ matrix.objet }}
+          retention-days: 3
+          # seulement les fichiers de cet objet : les autres, venus du dépôt, écraseraient les nouvelles mesures
+          path: |
+            resultats/${{ matrix.objet }}.json
+            demo/donnees/${{ matrix.objet }}.json
+            demo/donnees/banques/${{ matrix.objet }}.bin
+            demo/donnees/photos/${{ matrix.objet }}/
+  publier:
+    needs: objet
+    if: always() && needs.modele.result == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {name: modeles, path: recu/modeles}
+      - uses: actions/download-artifact@v4
+        with: {pattern: "objet-*", path: recu/objets, merge-multiple: true}
+      - run: |
+          cp recu/modeles/resnet18.onnx modele/ && mkdir -p demo && cp -r recu/objets/* . && rm -rf recu
+          pip install -e . && python -m inspection.tableau
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B mesures && git add -f modele/resnet18.onnx resultats demo/donnees README.md && git commit -m "Mesures du $(date +%F)" && git push -f origin mesures

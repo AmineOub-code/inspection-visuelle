@@ -1,0 +1,2 @@
+ONNX Runtime Web 1.31.1, Microsoft, licence MIT. https://github.com/microsoft/onnxruntime
+Copie non modifiée : ort.wasm.min.js, ort-wasm-simd-threaded.mjs, ort-wasm-simd-threaded.wasm.

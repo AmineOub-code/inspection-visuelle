@@ -1,0 +1,137 @@
+{
+ "objets": 12,
+ "images": {
+  "apprentissage": 3600,
+  "reglage": 1734,
+  "test": 2162
+ },
+ "simple": {
+  "defauts": 1200,
+  "defauts_manques": 285,
+  "bonnes": 962,
+  "bonnes_rejetees": 54,
+  "auroc_image": 0.9342698569856985,
+  "auroc_pixel": 0.9705934774470567,
+  "defauts_detectes": 915,
+  "defauts_detectes_localises": 833,
+  "ms_par_image": 268.4517650666673,
+  "atelier": {
+   "lumière -20 %": {
+    "defauts": 1200,
+    "defauts_manques": 263,
+    "bonnes": 962,
+    "bonnes_rejetees": 65,
+    "auroc_image": 0.9399521177117712
+   },
+   "lumière +20 %": {
+    "defauts": 1200,
+    "defauts_manques": 228,
+    "bonnes": 962,
+    "bonnes_rejetees": 145,
+    "auroc_image": 0.9292244224422442
+   },
+   "pièce tournée de 3°": {
+    "defauts": 1200,
+    "defauts_manques": 284,
+    "bonnes": 962,
+    "bonnes_rejetees": 62,
+    "auroc_image": 0.9345170792079207
+   },
+   "pièce tournée de 8°": {
+    "defauts": 1200,
+    "defauts_manques": 239,
+    "bonnes": 962,
+    "bonnes_rejetees": 334,
+    "auroc_image": 0.9209066831683169
+   },
+   "image un peu floue": {
+    "defauts": 1200,
+    "defauts_manques": 36,
+    "bonnes": 962,
+    "bonnes_rejetees": 714,
+    "auroc_image": 0.8931161166116611
+   }
+  }
+ },
+ "atelier": {
+  "defauts": 1200,
+  "defauts_manques": 312,
+  "bonnes": 962,
+  "bonnes_rejetees": 53,
+  "auroc_image": 0.9275463421342134,
+  "auroc_pixel": 0.9711117131069358,
+  "defauts_detectes": 888,
+  "defauts_detectes_localises": 814,
+  "ms_par_image": 257.02524020000135,
+  "atelier": {
+   "lumière -20 %": {
+    "defauts": 1200,
+    "defauts_manques": 285,
+    "bonnes": 962,
+    "bonnes_rejetees": 64,
+    "auroc_image": 0.930026210121012
+   },
+   "lumière +20 %": {
+    "defauts": 1200,
+    "defauts_manques": 272,
+    "bonnes": 962,
+    "bonnes_rejetees": 85,
+    "auroc_image": 0.9261973322332233
+   },
+   "pièce tournée de 3°": {
+    "defauts": 1200,
+    "defauts_manques": 329,
+    "bonnes": 962,
+    "bonnes_rejetees": 48,
+    "auroc_image": 0.932865704070407
+   },
+   "pièce tournée de 8°": {
+    "defauts": 1200,
+    "defauts_manques": 283,
+    "bonnes": 962,
+    "bonnes_rejetees": 278,
+    "auroc_image": 0.9213840209020902
+   },
+   "image un peu floue": {
+    "defauts": 1200,
+    "defauts_manques": 196,
+    "bonnes": 962,
+    "bonnes_rejetees": 202,
+    "auroc_image": 0.9054275027502751
+   }
+  }
+ },
+ "petit_256": {
+  "defauts": 1200,
+  "defauts_manques": 515,
+  "bonnes": 962,
+  "bonnes_rejetees": 67,
+  "auroc_image": 0.8634925742574256,
+  "auroc_pixel": 0.9479144137242411,
+  "defauts_detectes": 685,
+  "defauts_detectes_localises": 567,
+  "ms_par_image": 101.38212286666808
+ },
+ "lourd_256": {
+  "defauts": 1200,
+  "defauts_manques": 679,
+  "bonnes": 962,
+  "bonnes_rejetees": 50,
+  "auroc_image": 0.8179811606160615,
+  "auroc_pixel": 0.9375397579317064,
+  "defauts_detectes": 521,
+  "defauts_detectes_localises": 417,
+  "ms_par_image": 355.3517753333381
+ },
+ "lourd_512": {
+  "defauts": 1200,
+  "defauts_manques": 370,
+  "bonnes": 962,
+  "bonnes_rejetees": 51,
+  "auroc_image": 0.9227040154015401,
+  "auroc_pixel": 0.9723068807966664,
+  "defauts_detectes": 830,
+  "defauts_detectes_localises": 754,
+  "ms_par_image": 1255.9784334666651
+ }
+}

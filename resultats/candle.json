@@ -1,0 +1,172 @@
+{
+ "objet": "candle",
+ "nom": "Bougies",
+ "images": {
+  "apprentissage": 300,
+  "reglage": 180,
+  "test": 200
+ },
+ "simple": {
+  "auroc_image": 0.9466,
+  "auroc_pixel": 0.989490132852901,
+  "seuil": 0.5311818718910217,
+  "defauts": 100,
+  "defauts_manques": 28,
+  "bonnes": 100,
+  "bonnes_rejetees": 5,
+  "defauts_detectes": 72,
+  "defauts_detectes_localises": 69,
+  "banque": 3000,
+  "ms_par_image": 125.08110286666654,
+  "atelier": {
+   "lumière -20 %": {
+    "auroc_image": 0.9552,
+    "defauts": 100,
+    "defauts_manques": 24,
+    "bonnes": 100,
+    "bonnes_rejetees": 6
+   },
+   "lumière +20 %": {
+    "auroc_image": 0.9523,
+    "defauts": 100,
+    "defauts_manques": 24,
+    "bonnes": 100,
+    "bonnes_rejetees": 7
+   },
+   "pièce tournée de 3°": {
+    "auroc_image": 0.9508,
+    "defauts": 100,
+    "defauts_manques": 27,
+    "bonnes": 100,
+    "bonnes_rejetees": 4,
+    "temoin": {
+     "defauts": 100,
+     "defauts_manques": 29,
+     "bonnes": 100,
+     "bonnes_rejetees": 4
+    }
+   },
+   "pièce tournée de 8°": {
+    "auroc_image": 0.9299,
+    "defauts": 100,
+    "defauts_manques": 29,
+    "bonnes": 100,
+    "bonnes_rejetees": 4,
+    "temoin": {
+     "defauts": 100,
+     "defauts_manques": 29,
+     "bonnes": 100,
+     "bonnes_rejetees": 4
+    }
+   },
+   "image un peu floue": {
+    "auroc_image": 0.8799,
+    "defauts": 100,
+    "defauts_manques": 10,
+    "bonnes": 100,
+    "bonnes_rejetees": 31
+   }
+  }
+ },
+ "atelier": {
+  "auroc_image": 0.9348,
+  "auroc_pixel": 0.9895375122988315,
+  "seuil": 0.5439338088035583,
+  "defauts": 100,
+  "defauts_manques": 33,
+  "bonnes": 100,
+  "bonnes_rejetees": 5,
+  "defauts_detectes": 67,
+  "defauts_detectes_localises": 63,
+  "banque": 3000,
+  "ms_par_image": 124.08815380000155,
+  "atelier": {
+   "lumière -20 %": {
+    "auroc_image": 0.9404,
+    "defauts": 100,
+    "defauts_manques": 32,
+    "bonnes": 100,
+    "bonnes_rejetees": 6
+   },
+   "lumière +20 %": {
+    "auroc_image": 0.9439,
+    "defauts": 100,
+    "defauts_manques": 29,
+    "bonnes": 100,
+    "bonnes_rejetees": 6
+   },
+   "pièce tournée de 3°": {
+    "auroc_image": 0.95,
+    "defauts": 100,
+    "defauts_manques": 33,
+    "bonnes": 100,
+    "bonnes_rejetees": 2,
+    "temoin": {
+     "defauts": 100,
+     "defauts_manques": 34,
+     "bonnes": 100,
+     "bonnes_rejetees": 2
+    }
+   },
+   "pièce tournée de 8°": {
+    "auroc_image": 0.9392,
+    "defauts": 100,
+    "defauts_manques": 33,
+    "bonnes": 100,
+    "bonnes_rejetees": 2,
+    "temoin": {
+     "defauts": 100,
+     "defauts_manques": 34,
+     "bonnes": 100,
+     "bonnes_rejetees": 2
+    }
+   },
+   "image un peu floue": {
+    "auroc_image": 0.9079,
+    "defauts": 100,
+    "defauts_manques": 26,
+    "bonnes": 100,
+    "bonnes_rejetees": 14
+   }
+  }
+ },
+ "petit_256": {
+  "auroc_image": 0.8971,
+  "auroc_pixel": 0.9778013988316128,
+  "seuil": 0.4273484945297241,
+  "defauts": 100,
+  "defauts_manques": 43,
+  "bonnes": 100,
+  "bonnes_rejetees": 6,
+  "defauts_detectes": 57,
+  "defauts_detectes_localises": 46,
+  "banque": 3000,
+  "ms_par_image": 33.0498060000006
+ },
+ "lourd_256": {
+  "auroc_image": 0.8661,
+  "auroc_pixel": 0.9843242862177396,
+  "seuil": 0.45752108097076416,
+  "defauts": 100,
+  "defauts_manques": 68,
+  "bonnes": 100,
+  "bonnes_rejetees": 6,
+  "defauts_detectes": 32,
+  "defauts_detectes_localises": 26,
+  "banque": 3000,
+  "ms_par_image": 148.691910466664
+ },
+ "lourd_512": {
+  "auroc_image": 0.9189,
+  "auroc_pixel": 0.9904002209724159,
+  "seuil": 0.5308753252029419,
+  "defauts": 100,
+  "defauts_manques": 42,
+  "bonnes": 100,
+  "bonnes_rejetees": 4,
+  "defauts_detectes": 58,
+  "defauts_detectes_localises": 55,
+  "banque": 3000,
+  "ms_par_image": 662.571978733331
+ }
+}
